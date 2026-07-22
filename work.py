@@ -1,4 +1,3 @@
-# main.py
 from library import Library
 
 def menu():
